@@ -22,7 +22,7 @@ try {
   console.log('🌍 Environment:', dodoEnvironment);
   console.log('📦 Product ID:', productId || 'Not set');
 } catch (error) {
-  console.error('❌ Failed to load Dodo Payments SDK:', error.message);
+  console.error('❌ Failed to load DoDo Payments SDK:', error.message);
 }
 
 // Middleware
