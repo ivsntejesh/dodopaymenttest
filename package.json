@@ -1,0 +1,18 @@
+{
+  "name": "dodo-payments-test",
+  "version": "1.0.0",
+  "description": "Simple test app for Dodo Payments integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["dodo", "payments", "test"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "dodopayments": "^1.53.2"
+  }
+}
